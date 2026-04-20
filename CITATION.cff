@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "SSVD: Structured SVD for Parameter-Efficient Fine-Tuning in ASR"
+message: "If you use this repository, please cite the following work."
+type: software
+authors:
+  - family-names: Wang
+    given-names: Pu
+    email: pu.wang@esat.kuleuven.be
+  - family-names: Watanabe
+    given-names: Shinji
+  - family-names: Van hamme
+    given-names: Hugo
+repository-code: "https://github.com/wangpuup/SSVD"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  authors:
+    - family-names: Wang
+      given-names: Pu
+    - family-names: Watanabe
+      given-names: Shinji
+    - family-names: Van hamme
+      given-names: Hugo
+  title: "SSVD: Structured SVD for Parameter-Efficient Fine-Tuning and Benchmarking under Domain Shift in ASR"
+  year: 2025
+  booktitle: "IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)"
