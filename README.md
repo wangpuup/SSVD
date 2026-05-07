@@ -30,9 +30,32 @@ pip install git+https://github.com/wangpuup/LoRA@ssvd
 ```
 
 ## ESPnet usage
-An example ESPnet adapter configuration is provided in:
 
-`examples/espnet/sample_adapter.yaml`
+SSVD can be used in ESPnet through the configurable PEFT backend selection. The backend is selected in the YAML configuration by setting `adapter_type: ssvd`.
+
+An example OWSM fine-tuning configuration on the MyST corpus is provided in the ESPnet recipe:
+
+[`egs2/myst/asr1/conf/tuning/peft_tuning_owsm_ssvd.yaml`](https://github.com/wangpuup/espnet/blob/ssvd/egs2/myst/asr1/conf/tuning/peft_tuning_owsm_ssvd.yaml)
+
+See also the MyST recipe README:
+
+[`egs2/myst/asr1/README.md`](https://github.com/wangpuup/espnet/blob/ssvd/egs2/myst/asr1/README.md)
+
+A minimal SSVD configuration is shown below:
+
+```yaml
+use_adapter: true
+adapter: lora
+save_strategy: all
+
+adapter_conf:
+    rank: 0
+    alpha: 0
+    dropout_rate: 0.0
+    adapter_type: ssvd
+    rotation_ratio: 0.4
+    target_modules: [attn.linear_q, attn.linear_v]
+```
 
 ## Citation
 
